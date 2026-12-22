@@ -1,4 +1,4 @@
 
 
-Live URL: (Streamlit deploy hone ke baad yahan link aayega)
+Live URL:
 GitHub Repo: https://github.com/aadeelpervez/-streamlit-superstore-dashboard
